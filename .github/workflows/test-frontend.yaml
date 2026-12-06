@@ -94,7 +94,7 @@ jobs:
           - chrome
     services:
       postgres:
-        image: postgres:18@sha256:52e6ffd11fddd081ae63880b635b2a61c14008c17fc98cdc7ce5472265516dd0
+        image: postgres:19@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
         ports:
           - 54312:5432
         env:
